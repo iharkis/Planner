@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Floor Planner</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Floor Planner</h1>
+        </header>
+
+        <div class="toolbar">
+            <button class="tool-btn active" data-tool="room">
+                <span class="icon">🏠</span>
+                <span class="label">Room</span>
+            </button>
+            <button class="tool-btn" data-tool="door">
+                <span class="icon">🚪</span>
+                <span class="label">Door</span>
+            </button>
+            <button class="tool-btn" data-tool="window">
+                <span class="icon">🪟</span>
+                <span class="label">Window</span>
+            </button>
+            <button class="tool-btn" data-tool="furniture">
+                <span class="icon">🛋️</span>
+                <span class="label">Furniture</span>
+            </button>
+            <button class="tool-btn" data-tool="select">
+                <span class="icon">👆</span>
+                <span class="label">Move</span>
+            </button>
+            <button class="tool-btn clear-btn" data-tool="clear">
+                <span class="icon">🗑️</span>
+                <span class="label">Clear</span>
+            </button>
+        </div>
+
+        <div class="furniture-panel" id="furniturePanel" style="display: none;">
+            <h3>Select Furniture</h3>
+            <div class="furniture-grid">
+                <button class="furniture-btn" data-furniture="sofa">Sofa</button>
+                <button class="furniture-btn" data-furniture="chair">Chair</button>
+                <button class="furniture-btn" data-furniture="table">Table</button>
+                <button class="furniture-btn" data-furniture="bed">Bed</button>
+                <button class="furniture-btn" data-furniture="desk">Desk</button>
+                <button class="furniture-btn" data-furniture="cabinet">Cabinet</button>
+            </div>
+        </div>
+
+        <div class="canvas-container">
+            <canvas id="floorPlanCanvas"></canvas>
+        </div>
+
+        <div class="info-panel">
+            <p id="infoText">Tap to start drawing the room outline. Tap the first point again to close.</p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
